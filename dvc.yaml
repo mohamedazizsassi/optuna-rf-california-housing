@@ -1,0 +1,7 @@
+stages:
+  prepare_california_housing:
+    cmd: python tools/prepare_california_housing_splits.py
+    deps:
+      - tools/prepare_california_housing_splits.py
+    outs:
+      - data/california_housing

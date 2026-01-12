@@ -1,0 +1,15 @@
+schema: '2.0'
+stages:
+  prepare_california_housing:
+    cmd: python tools/prepare_california_housing_splits.py
+    deps:
+    - path: tools/prepare_california_housing_splits.py
+      hash: md5
+      md5: 6dba34aee881eb7852d590a2b59772ff
+      size: 4044
+    outs:
+    - path: data/california_housing
+      hash: md5
+      md5: ae9ece83866df0a0b894452a19b4c657.dir
+      size: 3832220
+      nfiles: 5
