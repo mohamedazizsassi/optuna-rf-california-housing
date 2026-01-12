@@ -1,0 +1,16 @@
+dataset: california_housing
+
+# Local dataset layout created by tools/prepare_california_housing_splits.py
+data_dir: data/california_housing
+splits:
+  train: splits/train.csv
+  val: splits/val.csv
+  test: splits/test.csv
+
+target_col: MedHouseVal
+
+# Default split parameters used by tools/prepare_california_housing_splits.py
+split_params:
+  test_size: 0.15
+  val_size: 0.15
+  random_state: 42

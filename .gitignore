@@ -16,5 +16,9 @@ data/california_housing/
 .dvc/tmp/
 .dvc/cache/
 
+# Local env files (may contain secrets)
+mlflow.env
+.env
+
 *.log
 *.pyc
